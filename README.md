@@ -11,8 +11,10 @@ I build systems tools, custom hardware restomods, mobile field consoles, and str
 My daily coding and AI machine is a real **1991 Macintosh Classic II** retrofitted with modern x86_64 hardware and immutable **Fedora Kinoite** Linux—styled like System 7 Platinum. Everything I build publicly lives here so others can learn from it, inspect it, and reuse it with zero guesswork about licensing.
 
 ---
-
-## What I Build (Explore My Public Repositories)
+## ABOUT ME
+I am a Graphic Designer and Cybersecurity Specialist that bridges two different fealed together.
+---
+## WHAT HAVE I CREATED
 
 ### 🖥️ Cyber-Archeology & Classic Desktops
 
