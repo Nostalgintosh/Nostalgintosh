@@ -104,6 +104,6 @@ Reviewed by / date:     ____________________________
 
 ## 6. Project-Specific Notes
 
-* **BRIEF Logo:** The vector wordmarks in `licenses/brief-logo.svg` and `licenses/brief-logo-dark.svg` are original artwork created by Matthew Coto (`@Nostalgintosh`).
+* **BRIEF Logo & Header Artwork:** The vector wordmarks in `licenses/brief-logo.svg` and `licenses/brief-logo-dark.svg` and the profile header banner in `assets/header.jpg` are original artwork created by Matthew Coto (`@Nostalgintosh`).
 * **Individual repositories:** Each linked repository under `github.com/Nostalgintosh` defines its own exact BRIEF track (`Case A`, `Case B`, or `Case C`) and governing `/licenses/` directory—always consult that repository's own `BRIEF.md` and `/licenses/` files.
 * **Third-party trademarks & El Capitan:** Third-party trademarks and assets referenced across linked projects belong to their respective owners. Anything related to **El Capitan** is copyrighted by a private small business and is excluded from all open-source tracks.
