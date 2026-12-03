@@ -1,0 +1,20 @@
+Copyright (c) 2026 Nostalgintosh
+
+Nostalgintosh (GitHub profile repository) is multi-licensed. You may use, copy,
+modify and distribute it under the terms of any ONE of the following licenses,
+at your option:
+
+  * MIT License                          licenses/MIT.txt
+  * Apache License, Version 2.0          licenses/APACHE-2.0.txt
+  * GNU General Public License v3.0 only licenses/GPL-3.0.txt
+
+Exclusions (not covered by the tracks above):
+  * Third-party trademarks and copyrighted assets referenced in linked projects
+    belong to their respective owners and are not licensed here.
+  * Anything related to El Capitan is copyrighted by a private small business
+    and is strictly excluded from all open-source licenses.
+
+SPDX-License-Identifier: MIT OR Apache-2.0 OR GPL-3.0-only
+
+BRIEF.md is a plain-English summary of these licenses. It is not a license
+and does not change them; the texts in licenses/ govern.
