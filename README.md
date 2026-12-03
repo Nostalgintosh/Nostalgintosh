@@ -54,7 +54,7 @@ Documenting what I learn, how I break it, and how I fix it—organized for both 
 
 ---
 
-## About BRIEF — How My Repositories Are Licensed
+## THE BRIEF LICENSE AND WHAT IS ABOUT
 
 <p>
   <a href="./BRIEF.md">
@@ -73,9 +73,6 @@ All repositories use **BRIEF (Baseline Rights, Intent, & Explanation File)**—a
 > **Legal Notice:** `BRIEF.md` is a **non-binding plain-English summary** designed for clarity and fast compliance review. It never replaces or modifies the underlying OSI-approved licenses. In every repository, the unmodified legal texts inside `/licenses/` govern legally.
 
 ---
-
-## License
-
 > **SOURCE CODE DISCLOSURE NOTICE:**
 > - **Choose `MIT` or `Apache-2.0`:** You **CAN** use and modify this code **without showing your source code**.
 > - **Choose `GPL-3.0`:** You **MUST show your source code** if you modify, change, and distribute this software.
