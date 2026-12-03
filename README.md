@@ -18,7 +18,7 @@ Systems tooling, disciplined engineering, classic computing recreations, and ope
   </a>
 </p>
 
-My repositories use **BRIEF (Baseline Rights, Intent, & Explanation File)**—a plain-English compliance wrapper paired with standard, unmodified OSI-approved licenses (`MIT`, `Apache-2.0`, and `GPL-3.0-only`).
+All repositories use **BRIEF (Baseline Rights, Intent, & Explanation File)**—a plain-English compliance wrapper paired with standard, unmodified OSI-approved licenses (`MIT`, `Apache-2.0`, and/or `GPL-3.0-only`).
 
 **Why BRIEF exists:** Most developers and teams don't want to dig through dense legal text just to answer one basic question before cloning a repo: *"Can I use this in a private project, or do I have to publish my source code?"* Every repository standardized with BRIEF puts that answer right at the top of `README.md` and `BRIEF.md`.
 
