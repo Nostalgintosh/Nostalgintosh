@@ -15,31 +15,42 @@ My daily coding and AI machine is a real **1991 Macintosh Classic II** retrofitt
 ## What I Build (Explore My Public Repositories)
 
 ### 🖥️ Cyber-Archeology & Classic Desktops
-![Multi-Licensed](https://img.shields.io/badge/BRIEF-Multi--Licensed-007EC6?style=flat-square) Bringing classic operating-system ergonomics into modern, reliable daily-driver software and hardware:- [**`Nostalgintosh-Classic-computer`**](https://github.com/Nostalgintosh/Nostalgintosh-Classic-computer) — The namesake *"Atomic Nostalgia"* restomod: modern x86_64 hardware and immutable **Fedora Kinoite** inside an original **Macintosh Classic II** case, complete with a custom `System7-pack` Platinum theme, crisp `ChicagoFLF` typography, and Konsole themed as SimpleText.
 
-![Proprietary-Safe](https://img.shields.io/badge/BRIEF-Proprietary--Safe-2EA44F?style=flat-square) [**`WebOS95`**](https://github.com/Nostalgintosh/WebOS95) — **MiniOS Classic**: a lightweight, zero-framework, local-first TypeScript browser new-tab desktop with switchable **Windows 95** and **Mac OS 9 Platinum** personalities sharing one unified state *(third-party Windows/Mac trademarks & artwork excluded)*.
+Bringing classic operating-system ergonomics into modern, reliable daily-driver software and hardware:
+
+[![Multi-Licensed](https://img.shields.io/badge/BRIEF-Multi--Licensed-007EC6?style=flat-square)](https://github.com/Nostalgintosh/Nostalgintosh-Classic-computer/blob/main/BRIEF.md) [**`Nostalgintosh-Classic-computer`**](https://github.com/Nostalgintosh/Nostalgintosh-Classic-computer) — The namesake *"Atomic Nostalgia"* restomod: modern x86_64 hardware and immutable **Fedora Kinoite** inside an original **Macintosh Classic II** case, complete with a custom `System7-pack` Platinum theme, crisp `ChicagoFLF` typography, and Konsole themed as SimpleText.
+
+[![Proprietary-Safe](https://img.shields.io/badge/BRIEF-Proprietary--Safe-2EA44F?style=flat-square)](https://github.com/Nostalgintosh/WebOS95/blob/main/BRIEF.md) [**`WebOS95`**](https://github.com/Nostalgintosh/WebOS95) — **MiniOS Classic**: a lightweight, zero-framework, local-first TypeScript browser new-tab desktop with switchable **Windows 95** and **Mac OS 9 Platinum** personalities sharing one unified state *(third-party Windows/Mac trademarks & artwork excluded)*.
 
 ### 🏛️ Mainframe Discipline for Modern Systems & AI
+
 Borrowing COBOL's rigid structure and JCL's deterministic error handling to make modern systems and LLM prompts predictable:
-![Proprietary-Safe](https://img.shields.io/badge/BRIEF-Proprietary--Safe-2EA44F?style=flat-square) [**`Garbage-Collector`**](https://github.com/Nostalgintosh/Garbage-Collector) — **`tgc` (The Garbage Collector)**: a zero-crate Rust CLI (~480 KB stripped binary) that treats macOS `~/Library` hygiene like Rust's memory model, built with COBOL division structure, a native JCL-style Rust batch job engine (`RC = 00/04/08/12`), blast-radius circuit breakers, Google Drive backup gating, and reversible `.tar.gz` trash staging.
-![Multi-Licensed](https://img.shields.io/badge/BRIEF-Multi--Licensed-007EC6?style=flat-square) [**`COPOL-DOCUMENT`**](https://github.com/Nostalgintosh/COPOL-DOCUMENT) — **COmmon Business Oriented Prompting (`COPOL`)**: a structured prompting language with `IDENTIFICATION` / `ENVIRONMENT` / `DATA` / `PROCEDURE` divisions, hard `TOK(n)` token governors, reusable `COPYBOOKS`, chunked `YLD` milestones, and `STOP RUN.` to stop AI scope creep and budget leaks—paired with the `copol-vscode` syntax extension.
-![Multi-Licensed](https://img.shields.io/badge/BRIEF-Multi--Licensed-007EC6?style=flat-square) [**`COBOL-DOCULOGUES`**](https://github.com/Nostalgintosh/COBOL-DOCULOGUES)  — Hands-on COBOL programs and copybook exercises exploring mainframe fundamentals firsthand.
+
+[![Proprietary-Safe](https://img.shields.io/badge/BRIEF-Proprietary--Safe-2EA44F?style=flat-square)](https://github.com/Nostalgintosh/Garbage-Collector/blob/main/BRIEF.md) [**`Garbage-Collector`**](https://github.com/Nostalgintosh/Garbage-Collector) — **`tgc` (The Garbage Collector)**: a zero-crate Rust CLI (~480 KB stripped binary) that treats macOS `~/Library` hygiene like Rust's memory model, built with COBOL division structure, a native JCL-style Rust batch job engine (`RC = 00/04/08/12`), blast-radius circuit breakers, Google Drive backup gating, and reversible `.tar.gz` trash staging.
+
+[![Multi-Licensed](https://img.shields.io/badge/BRIEF-Multi--Licensed-007EC6?style=flat-square)](https://github.com/Nostalgintosh/COPOL-DOCUMENT/blob/main/BRIEF.md) [**`COPOL-DOCUMENT`**](https://github.com/Nostalgintosh/COPOL-DOCUMENT) — **COmmon Business Oriented Prompting (`COPOL`)**: a structured prompting language with `IDENTIFICATION` / `ENVIRONMENT` / `DATA` / `PROCEDURE` divisions, hard `TOK(n)` token governors, reusable `COPYBOOKS`, chunked `YLD` milestones, and `STOP RUN.` to stop AI scope creep and budget leaks—paired with the `copol-vscode` syntax extension.
+
+[![Multi-Licensed](https://img.shields.io/badge/BRIEF-Multi--Licensed-007EC6?style=flat-square)](https://github.com/Nostalgintosh/COBOL-DOCULOGUES/blob/main/BRIEF.md) [**`COBOL-DOCULOGUES`**](https://github.com/Nostalgintosh/COBOL-DOCULOGUES) — Hands-on COBOL programs and copybook exercises exploring mainframe fundamentals firsthand.
 
 ### 📱 Handheld Tooling & AI-Assisted Experiments
+
 Repurposing everyday hardware into focused developer tools and prototyping with LLMs under strict human architecture:
-- [**`FlipperDevice`**](https://github.com/Nostalgintosh/FlipperDevice) ![Multi-Licensed](https://img.shields.io/badge/BRIEF-Multi--Licensed-007EC6?style=flat-square) — An open-source Android companion stack that turns a **Galaxy A11** into a dedicated Flipper-style field console: **Flipper Launcher** (Kotlin + Jetpack Compose terminal shell `fzsh` + mobile code editor + Termux bridge), **HackerBoard** (programmer soft keyboard with Tab, Esc, Ctrl/Alt, arrows & F-keys), and reversible ADB de-Google scripts.
-- 
-- ![Multi-Licensed](https://img.shields.io/badge/BRIEF-Multi--Licensed-007EC6?style=flat-square) [**`AppsByClaude`**](https://github.com/Nostalgintosh/AppsByClaude) — A monorepo of focused utilities ideated and architected by me and built with Claude, including a retro employee **Timecard App** with inclusive language support (Louisiana Creole & Pennsylvania Dutch) and **Smart Momitor** (C++17 / embedded thermometer tooling).
+
+[![Multi-Licensed](https://img.shields.io/badge/BRIEF-Multi--Licensed-007EC6?style=flat-square)](https://github.com/Nostalgintosh/FlipperDevice/blob/main/BRIEF.md) [**`FlipperDevice`**](https://github.com/Nostalgintosh/FlipperDevice) — An open-source Android companion stack that turns a **Galaxy A11** into a dedicated Flipper-style field console: **Flipper Launcher** (Kotlin + Jetpack Compose terminal shell `fzsh` + mobile code editor + Termux bridge), **HackerBoard** (programmer soft keyboard with Tab, Esc, Ctrl/Alt, arrows & F-keys), and reversible ADB de-Google scripts.
+
+[![Multi-Licensed](https://img.shields.io/badge/BRIEF-Multi--Licensed-007EC6?style=flat-square)](https://github.com/Nostalgintosh/AppsByClaude/blob/main/BRIEF.md) [**`AppsByClaude`**](https://github.com/Nostalgintosh/AppsByClaude) — A monorepo of focused utilities ideated and architected by me and built with Claude, including a retro employee **Timecard App** with inclusive language support (Louisiana Creole & Pennsylvania Dutch) and **Smart Momitor** (C++17 / embedded thermometer tooling).
 
 ### 📚 The Doculogues (Learning in Public) & Side Quests
+
 Documenting what I learn, how I break it, and how I fix it—organized for both practical troubleshooting and foundational study:
-![Multi-Licensed](https://img.shields.io/badge/BRIEF-Multi--Licensed-007EC6?style=flat-square) [**`TILDoculogue`**](https://github.com/Nostalgintosh/TILDoculogue)  — Daily *"Today I Learned"* notes across Linux (Fedora Kinoite), macOS, Windows, Unix, **IBM Z / z/OS** mainframes, homelab, hardware, networking, and programming.
 
-![Multi-Licensed](https://img.shields.io/badge/BRIEF-Multi--Licensed-007EC6?style=flat-square)  [**`Network-Doculogue`**](https://github.com/Nostalgintosh/Network-Doculogue) — Networking fundamentals (ISO/OSI layers, VPN/dVPN, Zero-Trust) written for CompTIA Network+ study and real-world personal/business network security.
+[![Multi-Licensed](https://img.shields.io/badge/BRIEF-Multi--Licensed-007EC6?style=flat-square)](https://github.com/Nostalgintosh/TILDoculogue/blob/main/BRIEF.md) [**`TILDoculogue`**](https://github.com/Nostalgintosh/TILDoculogue) — Daily *"Today I Learned"* notes across Linux (Fedora Kinoite), macOS, Windows, Unix, **IBM Z / z/OS** mainframes, homelab, hardware, networking, and programming.
 
-![Multi-Licensed](https://img.shields.io/badge/BRIEF-Multi--Licensed-007EC6?style=flat-square) [**`Dianetics-Doculogue`**](https://github.com/Nostalgintosh/Dianetics-Doculogue) — Conceptual notes exploring analytical vs. reactive system models for reasoning about AI behavior.
+[![Multi-Licensed](https://img.shields.io/badge/BRIEF-Multi--Licensed-007EC6?style=flat-square)](https://github.com/Nostalgintosh/Network-Doculogue/blob/main/BRIEF.md) [**`Network-Doculogue`**](https://github.com/Nostalgintosh/Network-Doculogue) — Networking fundamentals (ISO/OSI layers, VPN/dVPN, Zero-Trust) written for CompTIA Network+ study and real-world personal/business network security.
 
-![Multi-Licensed](https://img.shields.io/badge/BRIEF-Multi--Licensed-007EC6?style=flat-square)  [**`Recipes`**](https://github.com/Nostalgintosh/Recipes) — Working programs written in the **Chef** esoteric programming language (*Cook, Serve, Delicious!*).
+[![Multi-Licensed](https://img.shields.io/badge/BRIEF-Multi--Licensed-007EC6?style=flat-square)](https://github.com/Nostalgintosh/Dianetics-Doculogue/blob/main/BRIEF.md) [**`Dianetics-Doculogue`**](https://github.com/Nostalgintosh/Dianetics-Doculogue) — Conceptual notes exploring analytical vs. reactive system models for reasoning about AI behavior.
+
+[![Multi-Licensed](https://img.shields.io/badge/BRIEF-Multi--Licensed-007EC6?style=flat-square)](https://github.com/Nostalgintosh/Recipes/blob/main/BRIEF.md) [**`Recipes`**](https://github.com/Nostalgintosh/Recipes) — Working programs written in the **Chef** esoteric programming language (*Cook, Serve, Delicious!*).
 
 ---
 
