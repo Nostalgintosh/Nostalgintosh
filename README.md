@@ -2,7 +2,6 @@
   <img src="./assets/header.jpg" alt="NOSTALGINTOSH by Matthew Coto" width="100%">
 </p>
 
-# Hi, I'm Matthew Coto (`@Nostalgintosh`)
 
 [![BRIEF: Multi-Licensed](https://img.shields.io/badge/BRIEF-Multi--Licensed%20%7C%20Choose%20Track-007EC6?style=flat-square)](./BRIEF.md)
 
